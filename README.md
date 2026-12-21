@@ -14,7 +14,13 @@ SHA-256 berkas itu:
 
 `095548664b5c11c611a16ad190fc5fa41492f4b85a7ff89028e7b99b4d937632`
 
-APK Android versi 3.4.8 belum ikut rilis publik ini. APK yang ada sekarang belum ditandatangani kunci rilis, jadi kami menahannya sampai tanda tangannya benar. Kami tidak mau kamu memasang APK yang asal-usulnya tidak bisa kami buktikan.
+APK Android versi 3.4.8 juga ada di halaman Releases repo ini. Berkasnya bernama `MuseHub-Android-v3.4.8.apk`. Pasang langsung dari berkas itu; aplikasi ini belum terbit di Play Store.
+
+SHA-256 berkas APK itu:
+
+`b255a926ee43742c20729dde3ee2eae256d53b6e549783319450dcad69263079`
+
+Catatan tanda tangan, kami tulis terang: APK ini ditandatangani kunci debug proyek, bukan kunci rilis Play Store. Artinya Android bisa memasangnya langsung, tapi kalau nanti kami pindah ke kunci rilis resmi, kamu mungkin perlu mencopot versi ini dulu sebelum memasang versi berkunci resmi.
 
 Versi Electron juga belum ikut. Versi itu masih di 3.4.7 dan belum punya approval melayang, proxy per akun, dan Mode Pantau seperti versi Windows. Kami menahannya sampai paritasnya menyusul.
 
@@ -31,8 +37,6 @@ Extension dipasang per akun. Panel Muse from Meta sudah sampai layar Start chatt
 ## Free dan Pro
 
 Free menampung 5 akun. Pro menampung 15 akun.
-
-Harga Pro Rp49.000 sekali bayar. Harga intro Rp39.000.
 
 Beli Pro di Lynk: [Muse Hub Pro 15 akun](https://lynk.id/gegevision/q3xqwm0d7pl6). Kunci lisensi dikirim manual ke email checkout sesudah pembayaran terkonfirmasi.
 
