@@ -34,7 +34,7 @@ Free menampung 5 akun. Pro menampung 15 akun.
 
 Harga Pro Rp49.000 sekali bayar. Harga intro Rp39.000.
 
-Tautan beli Pro di Lynk menyusul. Placeholder: tautan Lynk belum dipasang di halaman ini, jadi untuk sekarang belum ada tombol beli yang bisa diklik dari sini.
+Beli Pro di Lynk: [Muse Hub Pro 15 akun](https://lynk.id/gegevision/q3xqwm0d7pl6). Kunci lisensi dikirim manual ke email checkout sesudah pembayaran terkonfirmasi.
 
 Lisensi Pro dicek saat aplikasi dibuka, berkala sesudahnya, saat aktivasi, dan saat halaman Paket Pro dibuka. Lisensi yang dicabut akan menurunkan aplikasi kembali ke Free. Kalau jaringan mati, status terakhir dipertahankan selama masa tenggang.
 
