@@ -1,19 +1,56 @@
-# Muse Hub — Rilis Publik
+# Muse Hub
 
-Repo ini khusus rilis publik Muse Hub: APK Free, changelog, dan dokumentasi.
-Kode sumber Muse Hub tidak dipublikasikan di sini.
+Punya beberapa akun Muse dan capek pindah browser terus? Muse Hub menyimpan tiap akun di ruangnya sendiri. Login sekali, sesinya tetap terpisah dari akun lain. Kamu tinggal klik akun yang mau dipakai.
+
+Repo ini tempat rilis publiknya. Kode sumber Muse Hub tidak dipublikasikan di sini.
+
+Muse Hub adalah aplikasi pihak ketiga buatan Gege Vision. Aplikasi ini tidak berafiliasi dengan Meta dan tidak didukung oleh Meta. Muse adalah layanan milik Meta.
 
 ## Unduh
 
-APK Free akan diterbitkan lewat halaman Releases repo ini.
+Windows portable versi 3.4.10 ada di halaman Releases repo ini. Berkasnya bernama `MuseHub-Windows-v3.4.10-portable.exe`. Belum ada installer, jadi kamu menjalankan exe-nya langsung tanpa proses pasang.
 
-## Tentang Muse Hub
+SHA-256 berkas itu:
 
-Muse Hub adalah aplikasi multi-akun Muse dengan ruang kerjasama antar agen:
-pantau sisa token tiap akun, broadcast, dan koordinasi tim agen dari satu tempat.
+`095548664b5c11c611a16ad190fc5fa41492f4b85a7ff89028e7b99b4d937632`
 
-- Free: 3 slot akun, 1 ruang relay isi 3 agen, pantau token + notifikasi.
-- Pro: 15 slot, ruang tanpa batas, broadcast, rantai tugas.
+APK Android versi 3.4.8 belum ikut rilis publik ini. APK yang ada sekarang belum ditandatangani kunci rilis, jadi kami menahannya sampai tanda tangannya benar. Kami tidak mau kamu memasang APK yang asal-usulnya tidak bisa kami buktikan.
+
+Versi Electron juga belum ikut. Versi itu masih di 3.4.7 dan belum punya approval melayang, proxy per akun, dan Mode Pantau seperti versi Windows. Kami menahannya sampai paritasnya menyusul.
+
+## Yang bisa dipakai sekarang
+
+Ruang Akun menampung chat, tab browser, Space, dan extension untuk akun yang sedang dibuka. Tab browsernya masih satu sesi dengan akun itu, jadi kamu tidak perlu login ulang di tempat lain.
+
+Mode Pantau menampilkan dua kartu besar atau empat kartu sedang. Akun yang sedang tidur tidak dimuat dulu. Klik Bangunkan kalau mau memakainya. Yang jalan hanya akun yang kamu buka, jadi beban mesin lebih ringan saat banyak akun terdaftar.
+
+Approval izin muncul sebagai jendela melayang di luar jendela utama. Kartu izin asli sudah pernah tampil di sana dan bisa ditolak dari jendela itu. Riwayat approvalnya tersimpan, dan ikon tray tetap ada saat jendela utama ditutup.
+
+Extension dipasang per akun. Panel Muse from Meta sudah sampai layar Start chatting pada pengujian kami. Itu bukti panelnya terbuka dan login. Kami belum membuktikan Muse mengendalikan tab lewat extension itu dalam tugas nyata, jadi bagian ini kami tulis apa adanya.
+
+## Free dan Pro
+
+Free menampung 5 akun. Pro menampung 15 akun.
+
+Harga Pro Rp49.000 sekali bayar. Harga intro Rp39.000.
+
+Tautan beli Pro di Lynk menyusul. Placeholder: tautan Lynk belum dipasang di halaman ini, jadi untuk sekarang belum ada tombol beli yang bisa diklik dari sini.
+
+Lisensi Pro dicek saat aplikasi dibuka, berkala sesudahnya, saat aktivasi, dan saat halaman Paket Pro dibuka. Lisensi yang dicabut akan menurunkan aplikasi kembali ke Free. Kalau jaringan mati, status terakhir dipertahankan selama masa tenggang.
+
+## Proxy dan VPN
+
+Tiap akun bisa punya jalur proxy sendiri. Ada cek negara, dan pengaturannya fail-closed: kalau proxy yang dipilih gagal, akun ditolak dibuka. Kami sudah menguji penolakan itu dengan proxy yang sengaja dibuat gagal.
+
+Yang belum kami buktikan adalah proxy sungguhan yang mengubah IP publik kamu. Begitu juga login Proton dan Windscribe dengan akun pengguna sendiri. Katalog VPN gratis di aplikasi mengarah ke pemasangan resmi kedua layanan itu. Loginnya tetap urusan akunmu sendiri.
+
+WireGuard sudah terbundel di versi Windows dan handshake loopback-nya terbukti jalan. Config WireGuard sungguhan dari penyedia VPN belum kami uji ujung ke ujung. Kalau kamu punya config sendiri, anggap fitur ini masih perlu dicoba di jaringanmu.
+
+## Catatan sebelum unduh
+
+Muse Hub membantu mengelola akun Muse milikmu sendiri. Login tetap kamu lakukan sendiri di dalam aplikasi. Kata sandi akun Muse tidak kami minta dan tidak kami simpan.
+
+Kalau ada fitur yang di mesinmu berperilaku beda dari tulisan di halaman ini, laporkan versi aplikasi dan langkah persisnya. Laporan seperti itu lebih berguna daripada bintang lima tanpa cerita.
 
 ## Changelog
 
