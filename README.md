@@ -8,19 +8,19 @@ Muse Hub adalah aplikasi pihak ketiga buatan Gege Vision. Aplikasi ini tidak ber
 
 ## Unduh
 
-Windows portable versi 3.4.10 ada di halaman Releases repo ini. Berkasnya bernama `MuseHub-Windows-v3.4.10-portable.exe`. Belum ada installer, jadi kamu menjalankan exe-nya langsung tanpa proses pasang.
+Windows portable versi 3.6.0 ada di halaman Releases repo ini. Berkasnya bernama `MuseHub-Windows-v3.6.0-portable.exe`. Belum ada installer, jadi kamu menjalankan exe-nya langsung tanpa proses pasang.
 
 SHA-256 berkas itu:
 
-`095548664b5c11c611a16ad190fc5fa41492f4b85a7ff89028e7b99b4d937632`
+`4dcf433df97dbcb8c4d0ceb41fcf2e1e3d9d5b9e25242a8ef8fd0936bca0fe70`
 
-APK Android versi 3.4.8 juga ada di halaman Releases repo ini. Berkasnya bernama `MuseHub-Android-v3.4.8.apk`. Pasang langsung dari berkas itu; aplikasi ini belum terbit di Play Store.
+APK Android versi 3.6.0 juga ada di halaman Releases repo ini. Berkasnya bernama `MuseHub-Android-v3.6.0.apk`. Pasang langsung dari berkas itu; aplikasi ini belum terbit di Play Store.
 
 SHA-256 berkas APK itu:
 
-`b255a926ee43742c20729dde3ee2eae256d53b6e549783319450dcad69263079`
+`7ad4d8a37ff2d23ee268b36ae3234122077836524906317cf0a14df9954b8c9c`
 
-Catatan tanda tangan, kami tulis terang: APK ini ditandatangani kunci debug proyek, bukan kunci rilis Play Store. Artinya Android bisa memasangnya langsung, tapi kalau nanti kami pindah ke kunci rilis resmi, kamu mungkin perlu mencopot versi ini dulu sebelum memasang versi berkunci resmi.
+Catatan tanda tangan, kami tulis terang: mulai versi 3.6.0 APK ditandatangani kunci rilis resmi Gege Vision, bukan lagi kunci debug. Aplikasi ini belum terbit di Play Store, jadi pasangnya langsung dari berkas APK. Pengguna APK lama wajib uninstall dulu sekali sebelum memasang versi ini, lalu login dan memasukkan lisensi lagi; Android menolak instal timpa beda tanda tangan. Sesudah sekali pindah, pembaruan berikutnya instal timpa biasa.
 
 Versi Electron juga belum ikut. Versi itu masih di 3.4.7 dan belum punya approval melayang, proxy per akun, dan Mode Pantau seperti versi Windows. Kami menahannya sampai paritasnya menyusul.
 
@@ -32,7 +32,9 @@ Mode Pantau menampilkan dua kartu besar atau empat kartu sedang. Akun yang sedan
 
 Approval izin muncul sebagai jendela melayang di luar jendela utama. Kartu izin asli sudah pernah tampil di sana dan bisa ditolak dari jendela itu. Riwayat approvalnya tersimpan, dan ikon tray tetap ada saat jendela utama ditutup.
 
-Extension dipasang per akun. Panel Muse from Meta sudah sampai layar Start chatting pada pengujian kami. Itu bukti panelnya terbuka dan login. Kami belum membuktikan Muse mengendalikan tab lewat extension itu dalam tugas nyata, jadi bagian ini kami tulis apa adanya.
+Extension dipasang per akun. Extension Muse resmi terbukti mengendalikan tab yang kamu izinkan lewat strip "Let Muse control this tab" dalam tugas nyata di Windows. Tanpa izin itu, extension tidak menyentuh tab mana pun.
+
+Pindah Sesi memindahkan akun yang sudah login antara Windows dan Android lewat berkas sesi terenkripsi kata sandi di menu Sesi, jadi kamu tidak login satu-satu lagi di perangkat kedua. Berkas sesi itu setara kunci akun: jaga kata sandinya, hapus berkasnya sesudah dipindah.
 
 ## Free dan Pro
 
@@ -46,7 +48,7 @@ Lisensi Pro dicek saat aplikasi dibuka, berkala sesudahnya, saat aktivasi, dan s
 
 Tiap akun bisa punya jalur proxy sendiri. Ada cek negara, dan pengaturannya fail-closed: kalau proxy yang dipilih gagal, akun ditolak dibuka. Kami sudah menguji penolakan itu dengan proxy yang sengaja dibuat gagal.
 
-Yang belum kami buktikan adalah proxy sungguhan yang mengubah IP publik kamu. Begitu juga login Proton dan Windscribe dengan akun pengguna sendiri. Katalog VPN gratis di aplikasi mengarah ke pemasangan resmi kedua layanan itu. Loginnya tetap urusan akunmu sendiri.
+Yang belum kami buktikan adalah proxy sungguhan yang mengubah IP publik kamu. Katalog VPN gratis di aplikasi mengarah ke pemasangan resmi Proton dan Windscribe. Proton terbukti menyala dan mengganti IP tab akun pada pengujian kami. Login extension Windscribe masih bisa berhenti di captcha penyedia; itu di luar kendali aplikasi. Loginnya tetap urusan akunmu sendiri, dan extension VPN hanya mengubah IP tab browser akun itu, bukan seluruh PC.
 
 WireGuard sudah terbundel di versi Windows dan handshake loopback-nya terbukti jalan. Config WireGuard sungguhan dari penyedia VPN belum kami uji ujung ke ujung. Kalau kamu punya config sendiri, anggap fitur ini masih perlu dicoba di jaringanmu.
 
