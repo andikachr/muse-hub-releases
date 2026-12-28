@@ -1,17 +1,38 @@
 # Changelog Muse Hub
 
-## v3.4.10, 21 Desember 2026
+Catatan lengkap tiap versi ada di halaman Releases repo ini:
+https://github.com/andikachr/muse-hub-releases/releases
 
-Rilis publik pertama. Windows portable versi 3.4.10 ada di halaman Releases.
+## v3.15.0, 28 Desember 2026
 
-Mode Pantau masuk ke menu utama, sesudah Monitor. Pilihannya dua kartu besar atau empat kartu sedang. Akun tidur tidak dimuat sampai kamu menekan Bangunkan.
+Pindah menu sidebar Android diperbaiki: layar dibangun sekali, panel sidebar dan daftar akun baru dibangun saat dibuka, badge Keputusan memakai cache, animasi menu lebih pendek. Ada mode hemat otomatis buat HP RAM kecil.
 
-Versi ini juga membawa approval melayang, proxy per akun dengan cek negara dan perilaku fail-closed, serta WireGuard terbundel yang handshake loopback-nya sudah jalan.
+## v3.14.0, 28 Desember 2026
 
-Free menampung 5 akun. Pro menampung 15 akun. Harga Pro Rp49.000 sekali bayar, harga intro Rp39.000. Tautan beli Pro di Lynk menyusul.
+Menu Lapor Bug & Saran punya badge angka balasan laporan yang belum dibaca. Bug kirim pesan @semua yang membuat satu akun macet dan tidak bisa chatting diperbaiki.
 
-APK Android 3.4.8 belum ikut rilis publik ini karena belum ditandatangani kunci rilis. Versi Electron 3.4.7 juga belum ikut.
+## v3.13.0, 27 Desember 2026
 
-SHA-256 `MuseHub-Windows-v3.4.10-portable.exe`:
+Grup akun di Beranda dan sidebar bisa dilipat sekali klik atau ketuk, dengan keadaan lipat yang terpisah. Tampilan Grid, List, dan Kompak benar-benar berbeda di semua tema.
 
-`095548664b5c11c611a16ad190fc5fa41492f4b85a7ff89028e7b99b4d937632`
+## v3.12.0, 27 Desember 2026
+
+Laporan bug bisa melampirkan satu gambar. Gambar dikompres di aplikasi dan hanya tampil di dashboard admin.
+
+## v3.11.0, 27 Desember 2026
+
+Sidebar dirapikan. Auto Approve permintaan agen diperbaiki buat antrean kartu izin yang banyak dan kartu berteks panjang.
+
+## v3.10.0, 27 Desember 2026
+
+Auto Approve bisa diaktifkan buat semua akun sekaligus. Pro menampung 20 akun Muse. Kepala halaman menyatu dengan tema dan tombol kembali melayang.
+
+## v3.9.0, 27 Desember 2026
+
+Auto Approve permintaan agen per akun. Urutan akun mengikuti pin favorit lalu aktivitas terbaru. Popup Connect dan OAuth menjadi jendela sungguhan di sesi akun yang sama.
+
+## v3.8.0, 27 Desember 2026
+
+Akun AI lain stabil: Muse, Claude, Gemini, ChatGPT, dan Custom dalam satu pintu Tambah akun, tampil berkelompok di Beranda dan Akun. Batas akun AI lain terpisah dari batas akun Muse. Preset peran agen khusus Pro, bahasa Jepang, Korea, dan Mandarin Sederhana, Sinkron Konteks atas perintah pengguna, dan Detail Kuota token tambahan.
+
+Versi sebelum ini lihat halaman Releases.
