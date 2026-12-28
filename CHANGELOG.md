@@ -3,6 +3,10 @@
 Catatan lengkap tiap versi ada di halaman Releases repo ini:
 https://github.com/andikachr/muse-hub-releases/releases
 
+## v3.15.1, 28 Desember 2026
+
+Menu kiri Settings Muse yang nyaris putih di atas putih saat tema chat gelap diperbaiki, jadi tetap terbaca seperti di browser.
+
 ## v3.15.0, 28 Desember 2026
 
 Pindah menu sidebar Android diperbaiki: layar dibangun sekali, panel sidebar dan daftar akun baru dibangun saat dibuka, badge Keputusan memakai cache, animasi menu lebih pendek. Ada mode hemat otomatis buat HP RAM kecil.
