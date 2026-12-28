@@ -3,6 +3,10 @@
 Catatan lengkap tiap versi ada di halaman Releases repo ini:
 https://github.com/andikachr/muse-hub-releases/releases
 
+## v3.16.4, 29 Desember 2026
+
+Klik kanan akun di sidebar Windows kini membuka menu Kelola tepat di dekat akun yang diklik, bukan jauh di tengah layar. Chat juga tidak lagi berubah putih kosong selama menu terbuka. Menu Kelola dari tombol di kartu Beranda dan Ruang Akun kini menempel di tombolnya dan tetap di dalam layar, tidak keluar tepi; klik di luar menu atau tekan Escape untuk menutupnya.
+
 ## v3.16.3, 28 Desember 2026
 
 Auto Approve permintaan agen kini menekan tombol Allow yang asli. Sebelumnya kliknya mengenai wadah kartu izin, jadi kartunya tidak hilang padahal saklarnya nyala. Keterangan di jendela approval kini sesuai keadaan saklar akunnya, dan jendelanya menutup sendiri begitu tidak ada lagi kartu yang menunggu. Angka kuota kini selalu sisa di semua tempat: header, kartu akun, sidebar, Monitor, dan Detail Kuota menampilkan persen dan bar sisa yang sama, jadi Free plan yang habis terbaca 0% sisa dengan bar kosong, bukan 100% di bawah label Sisa Kuota.
