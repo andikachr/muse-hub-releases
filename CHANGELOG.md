@@ -3,6 +3,10 @@
 Catatan lengkap tiap versi ada di halaman Releases repo ini:
 https://github.com/andikachr/muse-hub-releases/releases
 
+## v3.16.1, 28 Desember 2026
+
+Popup kosong saat agen membuka browser tidak lagi tampil menutupi chat di Windows. Jendelanya dibuat tersembunyi dan baru tampil begitu halamannya berjudul; yang 15 detik tetap tanpa judul ditutup otomatis. Popup login dan Connect tetap langsung tampil seperti biasa.
+
 ## v3.16.0, 28 Desember 2026
 
 Klik kanan akun di sidebar Windows kini membuka menu Kelola yang sama seperti di Beranda, termasuk Ganti nama. Panel akun yang menggantung sesudah extension VPN logout kini memunculkan arahan, dan jendela popup kosong dibatasi serta ditutup otomatis bila tetap kosong.
