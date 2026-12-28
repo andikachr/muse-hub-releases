@@ -3,6 +3,10 @@
 Catatan lengkap tiap versi ada di halaman Releases repo ini:
 https://github.com/andikachr/muse-hub-releases/releases
 
+## v3.16.3, 28 Desember 2026
+
+Auto Approve permintaan agen kini menekan tombol Allow yang asli. Sebelumnya kliknya mengenai wadah kartu izin, jadi kartunya tidak hilang padahal saklarnya nyala. Keterangan di jendela approval kini sesuai keadaan saklar akunnya, dan jendelanya menutup sendiri begitu tidak ada lagi kartu yang menunggu. Angka kuota kini selalu sisa di semua tempat: header, kartu akun, sidebar, Monitor, dan Detail Kuota menampilkan persen dan bar sisa yang sama, jadi Free plan yang habis terbaca 0% sisa dengan bar kosong, bukan 100% di bawah label Sisa Kuota.
+
 ## v3.16.2, 28 Desember 2026
 
 Muse Hub tidak lagi macet (not responding) saat popup browser agen muncul di Windows. Popup kosong kini ditampilkan sekali saja lewat antrean jendela utama, bukan dipaksa tampil berulang dari dalam kejadian halaman.
