@@ -3,6 +3,10 @@
 Catatan lengkap tiap versi ada di halaman Releases repo ini:
 https://github.com/andikachr/muse-hub-releases/releases
 
+## v3.16.2, 28 Desember 2026
+
+Muse Hub tidak lagi macet (not responding) saat popup browser agen muncul di Windows. Popup kosong kini ditampilkan sekali saja lewat antrean jendela utama, bukan dipaksa tampil berulang dari dalam kejadian halaman.
+
 ## v3.16.1, 28 Desember 2026
 
 Popup kosong saat agen membuka browser tidak lagi tampil menutupi chat di Windows. Jendelanya dibuat tersembunyi dan baru tampil begitu halamannya berjudul; yang 15 detik tetap tanpa judul ditutup otomatis. Popup login dan Connect tetap langsung tampil seperti biasa.
