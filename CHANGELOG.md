@@ -3,6 +3,10 @@
 Catatan lengkap tiap versi ada di halaman Releases repo ini:
 https://github.com/andikachr/muse-hub-releases/releases
 
+## v3.16.0, 28 Desember 2026
+
+Klik kanan akun di sidebar Windows kini membuka menu Kelola yang sama seperti di Beranda, termasuk Ganti nama. Panel akun yang menggantung sesudah extension VPN logout kini memunculkan arahan, dan jendela popup kosong dibatasi serta ditutup otomatis bila tetap kosong.
+
 ## v3.15.1, 28 Desember 2026
 
 Menu kiri Settings Muse yang nyaris putih di atas putih saat tema chat gelap diperbaiki, jadi tetap terbaca seperti di browser.
