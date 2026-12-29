@@ -3,6 +3,10 @@
 Catatan lengkap tiap versi ada di halaman Releases repo ini:
 https://github.com/andikachr/muse-hub-releases/releases
 
+## v3.16.6, 29 Desember 2026
+
+Popup izin Windows tidak lagi muncul berulang saat Auto Approve menyala. Klik Allow yang lambat hilang dari halaman kini ditunggu lebih lama, dan percobaan ulang berjalan diam-diam di latar belakang; popup hanya tampil lagi kalau memang butuh keputusan manual.
+
 ## v3.16.5, 29 Desember 2026
 
 Muse Hub kini memakai alamat server resmi api.musehub.cloud untuk lisensi, pengumuman, dan laporan bug. Aktivasi Pro dan cek pembaruan tetap jalan seperti biasa.
