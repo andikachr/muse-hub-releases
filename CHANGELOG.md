@@ -3,6 +3,10 @@
 Catatan lengkap tiap versi ada di halaman Releases repo ini:
 https://github.com/andikachr/muse-hub-releases/releases
 
+## v3.16.7, 29 Desember 2026
+
+Membuka menu sidebar (mis. VPN & Proxy) sesudah membuka chat tidak lagi membuat panel menu tertimpa chat. Broadcast membangunkan akun tidur otomatis sebelum mengirim, Mode Pantau langsung menampilkan chat akun di halamannya tanpa harus membuka chat dulu, dan tiap akun punya tombol Refresh sendiri. Header chat Android lebih ramping, info kuota sebaris, ruang chat lebih lega.
+
 ## v3.16.6, 29 Desember 2026
 
 Popup izin Windows tidak lagi muncul berulang saat Auto Approve menyala. Klik Allow yang lambat hilang dari halaman kini ditunggu lebih lama, dan percobaan ulang berjalan diam-diam di latar belakang; popup hanya tampil lagi kalau memang butuh keputusan manual.
