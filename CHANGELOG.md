@@ -3,6 +3,10 @@
 Catatan lengkap tiap versi ada di halaman Releases repo ini:
 https://github.com/andikachr/muse-hub-releases/releases
 
+## v3.16.5, 29 Desember 2026
+
+Muse Hub kini memakai alamat server resmi api.musehub.cloud untuk lisensi, pengumuman, dan laporan bug. Aktivasi Pro dan cek pembaruan tetap jalan seperti biasa.
+
 ## v3.16.4, 29 Desember 2026
 
 Klik kanan akun di sidebar Windows kini membuka menu Kelola tepat di dekat akun yang diklik, bukan jauh di tengah layar. Chat juga tidak lagi berubah putih kosong selama menu terbuka. Menu Kelola dari tombol di kartu Beranda dan Ruang Akun kini menempel di tombolnya dan tetap di dalam layar, tidak keluar tepi; klik di luar menu atau tekan Escape untuk menutupnya.
